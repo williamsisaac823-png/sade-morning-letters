@@ -1,2 +1,5 @@
 .alexa/
 .claude/
+.env*
+!.env.example
+*.bak-*
